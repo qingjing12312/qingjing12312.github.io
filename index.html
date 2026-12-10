@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zhihao.Lyu — Personal Page</title>
+
+  <!-- SEO / social preview -->
+  <meta name="description" content="Personal academic page of Zhihao.Lyu — BSc student in Computer Science at Xi'an Jiaotong-Liverpool University. Projects in networking, distributed computing and machine learning." />
+  <meta name="author" content="Zhihao.Lyu" />
+  <meta name="keywords" content="Zhihao.Lyu, XJTLU, computer science, networking, distributed computing, Spark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Zhihao.Lyu — Personal Page" />
+  <meta property="og:description" content="BSc Computer Science student at XJTLU. Networking, distributed computing, machine learning." />
+  <meta property="og:image" content="assets/og-image.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+  <!-- ===== accessibility: skip link ===== -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark">ZL</span>
+        <span class="brand-text">Zhihao.Lyu</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#coursework">Coursework</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+            </svg>
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2.4v2.4M12 19.2v2.4M2.4 12h2.4M19.2 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7" />
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Xi'an Jiaotong-Liverpool University · Academy of AIAT</p>
+          <h1>
+            Hi, I'm <span class="gradient-text">Zhihao.Lyu</span>
+          </h1>
+          <p class="lead">
+            A Computer Science undergraduate who likes making networks behave predictably and
+            data pipelines stay cheap. Currently going deep into socket programming,
+            distributed data processing, and large-scale machine learning.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">View my projects</a>
+            <a class="btn btn-ghost" href="mailto:Zhihao.Lyu24@student.xjtlu.edu.cn">Get in touch</a>
+          </div>
+          <ul class="fact-list">
+            <li><strong>Location</strong> Suzhou, China</li>
+            <li><strong>Focus</strong> Networking · Distributed Systems</li>
+            <li><strong>Status</strong> Open to internships</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile card">
+          <div class="avatar" aria-hidden="true">
+            <!-- Replace with an <img src="assets/avatar.jpg" alt="Zhihao.Lyu"> if you want a photo -->
+            <svg viewBox="0 0 120 120" role="img" aria-label="Initials avatar">
+              <defs>
+                <linearGradient id="avatarGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#4f7cff" />
+                  <stop offset="100%" stop-color="#22d3ee" />
+                </linearGradient>
+              </defs>
+              <rect width="120" height="120" rx="28" fill="url(#avatarGrad)" />
+              <text x="60" y="76" text-anchor="middle" font-family="Georgia, serif"
+                    font-size="46" font-weight="700" fill="#fff">ZL</text>
+            </svg>
+          </div>
+          <p class="hero-card-name">Zhihao.Lyu</p>
+          <p class="hero-card-role">BSc Computer Science</p>
+          <dl class="hero-card-stats">
+            <div><dt>5</dt><dd>Coursework<br>modules</dd></div>
+            <div><dt>3</dt><dd>Featured<br>projects</dd></div>
+            <div><dt>2</dt><dd>Languages<br>of code</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="section-index">01</span>
+        <h2>About me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <p>
+            I am a third-year Computer Science student at Xi'an Jiaotong-Liverpool University.
+            My interest in networking started with a simple question: why does a video call freeze
+            on one network and not another? Chasing that answer took me through TCP and UDP
+            behaviour, packet capture, and the trade-offs between reliability and latency.
+          </p>
+          <p>
+            Since then I have been building small systems to see the theory in action: a
+            socket-based video streamer, a hand-written MapReduce word counter, and Spark jobs
+            that run the same workload at a different scale. I care about measurement — if a claim
+            about performance is not backed by a graph, I do not trust it.
+          </p>
+          <p>
+            Outside of coursework I read about congestion control, help classmates debug their
+            lab environments, and keep notes on distributed systems papers.
+          </p>
+        </div>
+        <ul class="timeline reveal">
+          <li>
+            <span class="timeline-when">2025 — now</span>
+            <span class="timeline-what">BSc AIAT, XJTLU</span>
+          </li>
+          <li>
+            <span class="timeline-when">2026 Spring</span>
+            <span class="timeline-what">CSI205TC Networking &amp; Distributed Computing</span>
+          </li>
+          <li>
+            <span class="timeline-when">2026</span>
+            <span class="timeline-what">First GitHub Pages deployment</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <span class="section-index">02</span>
+        <h2>Selected projects</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="card-tag">Python · Sockets</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>TCP vs UDP video streaming</h3>
+          <p>
+            A video streamer implemented twice — once over TCP, once over UDP — so the two
+            transport protocols can be compared on the same file. Wireshark captures show
+            retransmissions under TCP and frame loss under UDP, with the latency difference
+            explained by head-of-line blocking.
+          </p>
+          <ul class="chips">
+            <li>socket</li><li>TCP</li><li>UDP</li><li>Wireshark</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="card-tag">Hadoop · Spark</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>Word count at three scales</h3>
+          <p>
+            The same word-count workload written three ways: plain Python MapReduce, Hadoop
+            MapReduce, and Apache Spark. The comparison tracks lines of code, shuffle volume and
+            wall-clock time on an identical input dataset.
+          </p>
+          <ul class="chips">
+            <li>MapReduce</li><li>HDFS</li><li>PySpark</li><li>Docker</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top">
+            <span class="card-tag">Spark MLlib</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>Predictive modelling pipeline</h3>
+          <p>
+            An end-to-end MLlib pipeline — cleaning, feature assembly, cross-validated model
+            selection, and evaluation — that reports accuracy, precision, recall and F1 alongside
+            a confusion matrix rather than a single headline number.
+          </p>
+          <ul class="chips">
+            <li>PySpark</li><li>MLlib</li><li>Pipelines</li><li>Evaluation</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="section-index">03</span>
+        <h2>Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-block reveal">
+          <h3>Languages</h3>
+          <ul class="bars">
+            <li><span>Python</span><span class="bar"><i style="--w:90%"></i></span></li>
+            <li><span>Java</span><span class="bar"><i style="--w:65%"></i></span></li>
+            <li><span>JavaScript</span><span class="bar"><i style="--w:60%"></i></span></li>
+            <li><span>SQL</span><span class="bar"><i style="--w:70%"></i></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-block reveal">
+          <h3>Networking &amp; systems</h3>
+          <ul class="chips chips-lg">
+            <li>TCP/IP</li><li>DNS</li><li>HTTP/2</li><li>TLS</li>
+            <li>Wireshark</li><li>Linux</li><li>Docker</li><li>Git</li>
+          </ul>
+        </div>
+
+        <div class="skill-block reveal">
+          <h3>Data &amp; ML</h3>
+          <ul class="chips chips-lg">
+            <li>Hadoop</li><li>Spark</li><li>MLlib</li><li>pandas</li>
+            <li>NumPy</li><li>Matplotlib</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COURSEWORK / ANALYSIS TARGET ================= -->
+    <section class="section" id="coursework">
+      <div class="section-head reveal">
+        <span class="section-index">04</span>
+        <h2>Coursework &amp; this page</h2>
+      </div>
+      <div class="note-panel reveal">
+        <p>
+          This site was built for the CSI205TC Networking and Distributed Computing coursework.
+          It is a deliberately small static site — one HTML document, one stylesheet, one script,
+          a handful of SVG icons — because a small site is easy to measure. Every request the
+          browser makes to render this page is visible in Wireshark, which makes it a clean
+          subject for latency, routing and protocol analysis.
+        </p>
+        <p>
+          It is served by GitHub Pages over HTTPS from a global content delivery network, so the
+          analysis below distinguishes the DNS lookup, the TCP handshake, the TLS negotiation and
+          the encrypted HTTP/2 exchange as separate phases rather than one opaque download.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <span class="section-index">05</span>
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-panel reveal">
+        <p class="contact-lead">The fastest way to reach me is email.</p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:Zhihao.Lyu24@student.xjtlu.edu.cn">Zhihao.Lyu24@student.xjtlu.edu.cn</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/qingjing12312" rel="noopener">github.com/qingjing12312</a>
+          </li>
+          <li>
+            <span class="contact-label">Location</span>
+            <span>Suzhou, Jiangsu, China</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Zhihao.Lyu. Built by hand with HTML, CSS and JavaScript.</p>
+    <p class="footer-small">
+      Hosted on GitHub Pages ·
+      <a href="https://github.com/qingjing12312/qingjing12312.github.io" rel="noopener">View source</a>
+    </p>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
